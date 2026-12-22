@@ -1,0 +1,30 @@
+#####WEAK->Strong
+#########fix the home work prompts
+1)WEAK:
+Give test data.
+Strong:
+Generate 10 sample test data records with realistic values,
+ including valid and invalid inputs. 
+ Present the data in a table with appropriate column names.
+
+2)WEAK:
+Find bugs  in the text data.
+Strong:
+Carefully analyze the given text data and identify all possible bugs,
+ errors, missing values, duplicate records, and inconsistencies. 
+ List each issue with its location and explanation.
+
+3)WEAK:
+Summarize the bug.
+Strong:
+Provide a clear summary of the identified bug, 
+including its cause, impact on the system, 
+and recommended steps to fix it.
+
+4)WEAK:
+Is this answer  Correct?
+Strong:
+Verify the given answer step by step. 
+Check its accuracy, identify any mistakes,
+ explain why they are incorrect, and
+  provide the corrected answer with a clear explanation.
